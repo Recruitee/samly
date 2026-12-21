@@ -22,6 +22,7 @@ defmodule Samly.Router do
        report-to /sso/csp-report;
        """
        |> String.replace("\n", " ")
+       |> String.trim()
 
   defp secure_samly(conn, _opts) do
     conn
